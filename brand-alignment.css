@@ -1,0 +1,22 @@
+/* Editorial alignment for existing assessment and verification interfaces. All functional markup and scripts retained. */
+:root{--bg:#F5F1E8;--surface:#fff;--surface-strong:#FFFDF8;--ink:#25313C;--muted:#53616B;--line:#D8D3C8;--accent:#102A43;--accent-strong:#123D59;--gold:#AF9152;--green:#276350;--shadow:none;--ehsp-ox:#7A263A;--ehsp-serif:Baskerville,"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+body{background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Noto Sans Bengali",sans-serif}
+body::before{background:none}
+body h1,body h2,body h3{font-family:var(--ehsp-serif);font-weight:500;color:var(--accent);letter-spacing:normal;line-height:1.16}
+body .bn,body [lang=bn]{font-family:"Noto Sans Bengali","Hind Siliguri","Nirmala UI",sans-serif;letter-spacing:normal}
+.site-header{position:relative;top:auto;backdrop-filter:none;background:var(--bg);border-bottom:1px solid var(--line);padding:1rem max(1rem,calc((100% - 1116px)/2))}
+.site-header .brand strong{font-family:var(--ehsp-serif);font-size:1.25rem;font-weight:500;color:var(--accent);line-height:1.2}
+.site-header .brand img{box-shadow:none!important}
+.nav-links a{font-weight:500;color:var(--accent);border-radius:3px}
+.nav-links a:hover{background:#ebe5da;color:var(--ehsp-ox)}
+body .button{border-radius:3px;box-shadow:none;transform:none;font-weight:600;font-size:.93rem;min-height:44px}
+body .button:hover{transform:none}
+body .button.primary{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:none}
+body .button.secondary{background:#fffdf8;color:var(--accent);border-color:var(--accent)}
+body .eyebrow{background:transparent;border:0;border-radius:0;padding:0;color:var(--ehsp-ox);font-weight:700;letter-spacing:.09em}
+body .card-badge,body .status{border-radius:3px}
+body :is(.hero-card,.info-card,.pathway-card,.recognition-panel,.disclaimer,.assessment-panel,.assessment-card,.quick-card,.register-panel,.mock-panel,.exam-panel,.check-panel,.test-panel,.review-panel,.module-panel,.course-panel){background:#fffdf8;border:1px solid var(--line);border-radius:3px;box-shadow:none}
+body .site-footer{border-top:1px solid var(--line)}
+body a:focus-visible,body button:focus-visible,body input:focus-visible,body select:focus-visible,body textarea:focus-visible{outline:3px solid #4F829E;outline-offset:3px}
+@media(max-width:850px){.site-header{gap:.7rem;flex-wrap:wrap}.nav-links{justify-content:flex-start}}
+@media(max-width:550px){.site-header .brand strong{font-size:1.1rem}.nav-links a{padding:.45rem .5rem}.site-header{padding:12px 18px}}
